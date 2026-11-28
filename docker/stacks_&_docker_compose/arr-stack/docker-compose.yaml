@@ -43,8 +43,8 @@ services:
       - "/docker/arr-stack/gluetun:/gluetun"
     networks:
       - front-end
-    # security_opt:
-    #   - no-new-privileges:true
+    security_opt:
+      - no-new-privileges:true
     logging:
       options:
         max-size: 10m
